@@ -1,0 +1,191 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; line-height:1.6; }
+
+/* Navbar */
+.navbar {
+  background:#111111; /* deep purple */
+  padding:10px;
+}
+.navbar ul { list-style:none; display:flex; justify-content:center; gap:20px; }
+.navbar a { color:#fff; text-decoration:none; font-weight:bold; }
+.navbar a:hover { text-decoration:underline; }
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to bottom right, #e6ccff, #f5f0ff);
+  background-image: url('hero image.jpg'); /* replace with your image */
+  background-size: cover;
+  background-position: center;
+  color:#fff;
+  text-align:center;
+  padding:80px 20px;
+}
+.hero h1 { font-size:2.5rem; margin-bottom:20px; }
+.cta {
+  padding:12px 24px;
+  background:#0077ff;
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+.cta:hover { background:#0055aa; transform:scale(1.05); }
+
+.account-link { margin-top:15px; }
+.signup-form {
+  display:none;
+  opacity:0;
+  transition:opacity 0.5s ease;
+  margin-top:20px;
+}
+.signup-form.show { display:block; opacity:1; }
+.signup-form input {
+  display:block;
+  margin:10px auto;
+  padding:10px;
+  width:80%;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+.signup-form button {
+  background:#28a745;
+  color:#fff;
+  border:none;
+  padding:10px 20px;
+  border-radius:4px;
+  cursor:pointer;
+  transition:0.3s;
+}
+.signup-form button:hover { background:#218838; }
+
+/* Services Grid */
+.services { padding:40px; text-align:center; }
+.services h2 { margin-bottom:20px; }
+.services .grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.card {
+  background:#f0f0f0;
+  padding:20px;
+  border-radius:8px;
+  transition:0.3s ease;
+}
+.card img { width:100%; height:150px; object-fit:cover; border-radius:8px; }
+.card p { margin-top:10px; font-weight:bold; }
+.card:hover { background:#0055aa; transform:translateY(-5px); }
+
+.testimonials {
+  padding: 70px;
+  text-align: center;
+  background: #0055aaf0;
+}
+.testimonials h2 { margin-bottom: 20px; }
+
+/* Each testimonial card */
+.testimonial {
+  padding: 20px;
+  max-width: 300px; /* set a proper width */
+  display: inline-block; /* allows them to sit side by side */
+  margin: 10px; /* spacing between boxes */
+  background: #d3d3d3;
+  vertical-align: top; /* aligns them neatly */
+}
+.round { border-radius: 30%; width: 70px; height: 70px; }
+.testimonial p { margin-top: 10px; }
+/* Pricing */
+.pricing { padding:40px; text-align:center; }
+.pricing h2 { margin-bottom:20px; }
+.plans { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.plan {
+  flex:1 1 250px;
+  padding:20px;
+  border:1px solid #333;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s ease;
+  color:#111; /* almost black text */
+}
+
+/* Instant plan */
+.plan.instant {
+  background:#fff;
+}
+.plan.instant:hover {
+  background:#f0f0f0;
+}
+
+/* Basic plan */
+.plan.basic {
+  background:#fefefe;
+}
+.plan.basic:hover {
+  background:#ffd700; /* yellow hover */
+  color:#000;
+}
+
+/* Premium plan */
+.plan.premium {
+  background:#fefefe; /* ash/gray */
+}
+.plan.premium:hover {
+  background:#a9a9a9;
+  color:#000;
+}
+
+/* Active plan (when clicked) */
+.plan.active {
+  transform:scale(1.1);
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  background:#333;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+footer p { margin:5px 0; }
+
+/* Responsive Media Queries */
+@media (max-width: 360px) {
+  .hero h1 { font-size:1.8rem; }
+  .cta { width:100%; }
+  .services .grid { grid-template-columns:1fr; }
+  .plans { flex-direction:column; }
+}
+
+@media (min-width: 768px) and (max-width: 1439px) {
+  .services .grid { grid-template-columns:repeat(2,1fr); }
+  .plans { flex-direction:row; }
+}
+
+@media (min-width: 1440px) {
+  .hero { display:flex; flex-direction:column; align-items:center; }
+  .signup-form { display:block; opacity:1; width:40%; }
+  .services .grid { grid-template-columns:repeat(3,1fr); }
+  
+  /* Base styles (desktop/larger screens) */
+.testimonial {
+  padding: 20px;
+  max-width: 300px;
+  display: inline-block;
+  margin: 10px;
+  background: #d3d3d3;
+  vertical-align: top;
+}
+
+/* Responsive layout for tablets and smaller devices */
+@media (max-width: 768px) {
+  .testimonial {
+    max-width: 100%;   /* take full width */
+    display: block;    /* stack vertically */
+    margin: 15px auto; /* center with spacing */
+  }
+}
+}
+  
